@@ -16,7 +16,7 @@ The best known strategy needs about 7.437 times the distance (Czyzowicz, Killick
 | The same when the faulty robot can only be assumed silent | `ThreeRobots.six_weak` |
 | Evacuation with one silent robot: ratio at least 6 | `ThreeRobots.six_evacuation` |
 
-A proof by hand is in `note/note.md`. Not peer reviewed. No external human review, and no review of the Lean statements by a separate AI system so far.
+A proof by hand is in `note/note.md`. A preprint ([alphaXiv:2612.three-robots-one-faulty](https://www.alphaxiv.org/abs/2612.three-robots-one-faulty), https://doi.org/10.83249/thrj-rt20; alphaXiv AI Track, not peer reviewed) carries the same argument to its limit, about 6.0154, on paper only: Lean proves 6. Not peer reviewed. No external human review, and no review of the Lean statements by a separate AI system so far.
 
 ## Build
 
