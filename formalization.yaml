@@ -1,0 +1,87 @@
+version: "v0.4"
+project:
+  name: "Three robots, one liar: no strategy beats ratio 6"
+  description: >-
+    Three robots of speed at most 1 search the real line for a target; one of them may stay silent or lie. Every
+    strategy needs at least 6 times the distance of the target in the worst case. Same bound for evacuation with
+    one silent robot.
+  authors: ["Valentin Strach"]
+  responsible_maintainers: ["Valentin Strach"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["cs.DM", "math.CO"]
+  msc2020: ["68W40", "91A05"]
+
+sources:
+  - title: "Lean proof for the problem e-byz-line-search"
+    id: "https://lefttosolve.com/p/e-byz-line-search"
+    authors: ["thatoneguy006"]
+    type: other
+    relationship: adapts
+    location: "statements/e-byz-line-search.lean and proofs/e-byz-line-search.lean, December 2026"
+    note: >-
+      Proves the bound 11/2, with Codex (model gpt-6). The formal model, the structure of the proof and several
+      lemmas are reused. The constant 6, the weaker hypothesis and evacuation are added here.
+    author_endorsement: not-contacted
+  - title: "Lower Bounds for Searching Robots, some Faulty"
+    id: "https://arxiv.org/abs/1707.05077"
+    authors: ["Andrey Kupavskii", "Emo Welzl"]
+    type: article
+    relationship: background
+    note: "Bound 5.23, and the method of multiplying search budgets."
+    author_endorsement: not-contacted
+  - title: "Search and evacuation with a near majority of faulty agents"
+    id: "https://arxiv.org/abs/2605.08355"
+    authors: ["Jurek Czyzowicz", "Ryan Killick", "Evangelos Kranakis", "Grzegorz Stachowiak"]
+    type: article
+    relationship: background
+    note: "Best known strategy, ratio about 7.437."
+    author_endorsement: not-contacted
+
+status:
+  scope: >-
+    The lower bound 6 for search and for evacuation. Not formalised: the upper bound 7.437 and the remark on the
+    limit of the method, about 6.015.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: ["Claude Opus 5.6"]
+      framework: "Claude Code"
+      tool_setup: >-
+        The agent found the improvement and wrote the new Lean code and the documentation. The starting proof was
+        written by thatoneguy006 with Codex.
+      prompting_notes: >-
+        The maintainer directed the work and decided what to publish.
+
+fidelity:
+  divergences: >-
+    A faulty robot follows its planned path and only its reports are arbitrary, which is enough for a lower bound.
+    All reports, silence included, are available to every robot.
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: >-
+    No human review, and no review of the formal statement by a separate AI system. Only the model that wrote the
+    proof has reread it.
+
+alignment:
+  namespace: ThreeRobots
+  statements:
+    - source: "Note, Theorem, search"
+      lean: ThreeRobots.six
+      module: Solution
+      status: proved
+    - source: "Note, section 6: only a silent faulty robot assumed"
+      lean: ThreeRobots.six_weak
+      module: Solution
+      status: proved
+    - source: "Note, Theorem, evacuation"
+      lean: ThreeRobots.six_evacuation
+      module: Solution
+      status: proved

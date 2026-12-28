@@ -1,0 +1,3 @@
+'ThreeRobots.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRobots.six_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRobots.six_evacuation' depends on axioms: [propext, Classical.choice, Quot.sound]

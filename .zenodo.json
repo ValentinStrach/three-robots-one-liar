@@ -1,0 +1,46 @@
+{
+  "title": "Three robots, one liar: no strategy beats ratio 6",
+  "upload_type": "software",
+  "publication_date": "2026-12-28",
+  "language": "eng",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "creators": [
+    {
+      "name": "Strach, Valentin",
+      "affiliation": "Progresser en maths"
+    }
+  ],
+  "description": "<p>Three robots leave the same point of a line at speed at most 1 and look for a target at an unknown distance d &ge; 1. One of them, nobody knows which, may stay silent or lie. We prove that in the worst case every strategy needs at least 6 times the distance of the target. The same bound is proved for evacuation, when one robot may stay silent and both others must reach the target. The best known strategy needs about 7.437 times the distance (Czyzowicz, Killick, Kranakis and Stachowiak), so the best ratio remains open.</p><p>This repository contains a complete proof in Lean 4 with Mathlib, using only the standard axioms, and a short note with a proof by hand.</p><p>The method is not ours: it comes from Kupavskii and Welzl, who proved the bound 5.23. The GitHub account thatoneguy006, with Codex, then proved 5.5 in Lean (Left to Solve, December 2026). Our code is adapted from that proof, under the Apache 2.0 licence. The step from 5.5 to 6, a weaker hypothesis on the strategy and the evacuation problem are added here. We found no higher bound in the literature we searched, which does not prove that there is none; we do not claim priority.</p><p>Contributions: Valentin Strach directed the work and decided what to publish. Claude Opus 5.6 (Anthropic) found the improvement and wrote the new Lean code and the texts. Not peer reviewed; no human review and no separate AI review of the Lean statements.</p>",
+  "keywords": [
+    "linear search",
+    "faulty robots",
+    "Byzantine faults",
+    "lower bound",
+    "evacuation",
+    "Lean 4",
+    "formal proof"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://lefttosolve.com/p/e-byz-line-search",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1707.05077",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2605.08355",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://progresser-en-maths.com/trois-robots-dont-un-menteur/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}
