@@ -25,7 +25,7 @@ lake exe cache get
 lake build
 ```
 
-`ThreeRobots/Statement.lean` contains the model, `Challenge.lean` the three statements with `sorry`, for comparison, and `Solution.lean` their proofs. There is no other `sorry`.
+`ThreeRobots/Statement.lean` contains the model, `Challenge.lean` the same model and the three statements with `sorry`, for comparison, and `Solution.lean` their proofs. There is no other `sorry`.
 
 Lean 4.36.0, Mathlib v4.36.0. Axioms: propext, Classical.choice, Quot.sound (`lake_build_axioms.txt`).
 
