@@ -34,3 +34,5 @@ Lean 4.36.0, Mathlib v4.36.0. Axioms: propext, Classical.choice, Quot.sound (`la
 Valentin Strach directed the work and decided what to publish. Claude Opus 5.6 (Anthropic) found the improvement and wrote the Lean code that is new, and the texts. thatoneguy006 has not been contacted.
 
 An article in French, with a simulator: [progresser-en-maths.com](https://progresser-en-maths.com/trois-robots-dont-un-menteur/). Licence: Apache 2.0, as for the reused files.
+
+Archive, all versions: https://doi.org/10.5281/zenodo.25722025 (version 1.0.0: https://doi.org/10.5281/zenodo.25722026).

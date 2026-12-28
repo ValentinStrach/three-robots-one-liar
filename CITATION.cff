@@ -8,6 +8,7 @@ authors:
     affiliation: Progresser en maths
 date-released: 2026-12-28
 version: 1.0.0
+doi: 10.5281/zenodo.25722025
 license: Apache-2.0
 repository-code: "https://github.com/ValentinStrach/three-robots-one-liar"
 url: "https://progresser-en-maths.com/trois-robots-dont-un-menteur/"
