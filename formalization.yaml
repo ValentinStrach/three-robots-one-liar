@@ -39,6 +39,14 @@ sources:
     note: "Best known strategy, ratio about 7.437."
     author_endorsement: not-contacted
 
+related_formalizations:
+  - id: "https://lefttosolve.com/p/e-byz-line-search"
+    relationship: adapts
+    note: >-
+      thatoneguy006, with Codex (Left to Solve), lower bound 5.5 in Lean. Its formal model, the structure of its
+      proof and several of its lemmas are reused here; the bound 6, the weaker hypothesis on the strategy and the
+      evacuation statement are added.
+
 status:
   scope: >-
     The lower bound 6 for search and for evacuation. Not formalised: the upper bound 7.437 and the remark on the
