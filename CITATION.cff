@@ -12,6 +12,10 @@ doi: 10.5281/zenodo.25722025
 license: Apache-2.0
 repository-code: "https://github.com/ValentinStrach/three-robots-one-liar"
 url: "https://progresser-en-maths.com/trois-robots-dont-un-menteur/"
+identifiers:
+  - type: other
+    value: PALOMAR-2027-01-02-000065
+    description: "Palomar registration of the Lean theorems (version 1, commit 3fbe1b0)"
 abstract: >-
   Lean 4 proof that three robots searching a line for a target, one of them possibly faulty, need at least 6
   times the distance of the target in the worst case. The same bound is proved for evacuation with one silent

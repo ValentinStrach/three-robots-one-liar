@@ -18,6 +18,8 @@ The best known strategy needs about 7.437 times the distance (Czyzowicz, Killick
 
 In `six_weak`, silence only limits which faulty behaviour the plan must be able to realise: for every faulty robot and every time, some history must be possible in which that robot has said nothing. The identification guarantee still covers all possible histories, including those in which the faulty robot lies. So this is not a search bound for a model where the faulty robot can only stay silent.
 
+The Lean theorems are registered with Palomar ([PALOMAR-2027-01-02-000065](https://palomar-registry.org/entry?id=PALOMAR-2027-01-02-000065&version=1), version 1, commit 3fbe1b0); this is a mechanical check, not a human review.
+
 A proof by hand is in `note/note.md`. A preprint ([alphaXiv:2612.three-robots-one-faulty](https://www.alphaxiv.org/abs/2612.three-robots-one-faulty), https://doi.org/10.83249/thrj-rt20; alphaXiv AI Track, not peer reviewed) carries the same argument to its limit, about 6.0154, on paper only: Lean proves 6. Not peer reviewed. No external human review, and no review of the Lean statements by a separate AI system so far.
 
 ## Build
